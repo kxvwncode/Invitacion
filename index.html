@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Mis XV Años · Dayanna</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body class="lock">
+    <div id="gate">
+      <div class="mono">D</div>
+      <p class="script" style="color:#fff;font-size:2.6rem;margin-top:14px">Dayanna</p>
+      <p class="small">Te invito a mis XV años</p>
+      <button class="btn" id="openBtn">Abrir invitación</button>
+    </div>
+    <div id="bf" aria-hidden="true"></div>
+
+    <main class="strip">
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <symbol id="orn" viewBox="0 0 120 14">
+            <path d="M2 7h42M76 7h42" stroke="#b08d4f" stroke-width="1" fill="none"/>
+            <path d="M60 1l6 6-6 6-6-6z" fill="#b497e0"/>
+            <circle cx="48" cy="7" r="2" fill="#b08d4f"/>
+            <circle cx="72" cy="7" r="2" fill="#b08d4f"/>
+          </symbol>
+          <symbol id="bfly" viewBox="0 0 24 24">
+            <g class="wing">
+              <path d="M12 12C8 3 1 4 3 11c1 4 6 3 9 1zM12 12c-4 2-8 1-8 6 0 3 5 3 8-6z" fill="#c4a8ee"/>
+              <path d="M12 12c4-9 11-8 9-1-1 4-6 3-9 1zM12 12c4 2 8 1 8 6 0 3-5 3-8-6z" fill="#a98adf"/>
+            </g>
+            <rect x="11.4" y="7" width="1.2" height="12" rx=".6" fill="#4c3380"/>
+          </symbol>
+          <symbol id="i-church" viewBox="0 0 48 48">
+            <path d="M24 4v8M20 8h8M10 24l14-12 14 12v18H10zM20 42V30h8v12"/>
+          </symbol>
+          <symbol id="i-goblet" viewBox="0 0 48 48">
+            <path d="M14 6h20c0 12-4 19-10 20-6-1-10-8-10-20zM24 26v14M15 42h18"/>
+          </symbol>
+          <symbol id="i-toast" viewBox="0 0 48 48">
+            <g transform="rotate(-14 16 24)">
+              <path d="M9 8h12c0 9-2 14-6 15-4-1-6-6-6-15zM15 23v15M10 40h10"/>
+            </g>
+            <g transform="rotate(14 32 24)">
+              <path d="M27 8h12c0 9-2 14-6 15-4-1-6-6-6-15zM33 23v15M28 40h10"/>
+            </g>
+          </symbol>
+          <symbol id="i-meal" viewBox="0 0 48 48">
+            <circle cx="24" cy="24" r="14"/>
+            <circle cx="24" cy="24" r="9"/>
+            <path d="M9 10v12M6 10v7c0 3 2 5 3 5s3-2 3-5v-7M39 10v30M35 10c0 8 1 13 4 13"/>
+          </symbol>
+          <symbol id="i-waltz" viewBox="0 0 48 48">
+            <circle cx="18" cy="11" r="4"/>
+            <circle cx="32" cy="12" r="4"/>
+            <path d="M18 15l-5 13 7 3 4-10M32 16l5 10-7 5-5-10M13 28l-5 13M20 31l-3 10M37 26l5 11M30 31l4 10M24 21l5 4"/>
+            <path d="M9 42h30"/>
+          </symbol>
+          <symbol id="i-dance" viewBox="0 0 48 48">
+            <circle cx="24" cy="10" r="4"/>
+            <path d="M24 14v12M24 18l-9 7M24 18l9 7M24 26l-8 14M24 26l8 14"/>
+            <path d="M12 24l-5-5M36 24l5-5M11 40l-4-3M37 40l4-3"/>
+          </symbol>
+        </defs>
+      </svg>
+
+      <!-- PORTADA -->
+      <section class="hero">
+        <div class="gt-wrap rv">
+          <img class="gt-img" alt="" src="images/columnas.webp">
+          <div class="gt">
+            <h1 class="script t1">Mis XV Años</h1>
+            <p class="script t2">Dayanna</p>
+          </div>
+        </div>
+        <div class="arch rv" style="margin-top:-6px">
+          <img alt="Dayanna con su corona y ramo lila" src="images/foto-retrato.jpg">
+        </div>
+        <p class="quote rv" style="margin-top:34px">“Hay momentos inolvidables que se atesoran con el corazón para siempre. Por eso, con alegría y emoción, quiero compartir contigo esta noche maravillosa celebrando juntos mis XV años.”</p>
+        <div class="player rv">
+          <button class="play" id="play" aria-label="Reproducir música">▶</button>
+          <div class="bars"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <p class="small rv" style="margin-top:6px">Dale play</p>
+      </section>
+
+      <!-- FAMILIA -->
+      <section class="sec dc">
+        <i class="deco d-florr l"></i>
+        <i class="deco d-florr r"></i>
+        <p class="rv">Acompáñame en este día tan especial junto a:</p>
+        <p class="rv padrinos-label">Mis padres</p>
+        <p class="script names rv">Isrrael Ramírez Vázquez <br> Claudia Gracias Carrillo</p>
+        <p class="rv padrinos-label">En compañía de mis padrinos</p>
+        <p class="script padrinos rv">Nombre Apellido <br> Nombre Apellido</p>
+      </section>
+
+      <!-- FECHA -->
+      <section class="sec" style="padding-top:20px">
+        <p class="small rv">A festejar mis XV años</p>
+        <p class="small rv" style="margin-top:4px">Miércoles</p>
+        <p class="script rv" style="font-size:3.1rem;line-height:1.15;color:var(--gold)">23 de diciembre</p>
+        <p class="small rv">2026</p>
+        <p class="script rv" style="font-size:1.8rem;color:var(--gold);margin-top:24px">Faltan</p>
+        <div class="cd rv" id="cd">
+          <div><b id="d">0</b><span>Días</span></div>
+          <div><b id="h">0</b><span>Horas</span></div>
+          <div><b id="m">0</b><span>Min</span></div>
+          <div><b id="s">0</b><span>Seg</span></div>
+        </div>
+        <h2 class="rv" style="margin-top:34px">El gran día</h2>
+        <p class="rv" style="font-size:1.1rem;letter-spacing:.2em;text-transform:uppercase">Diciembre</p>
+        <div class="cal rv" id="cal"></div>
+      </section>
+
+      <figure class="band rv">
+        <img alt="Dayanna en el jardín con su vestido lila" src="images/foto-jardin.jpg">
+      </figure>
+
+      <!-- LUGARES -->
+      <section class="sec dcb">
+        <i class="deco d-flor bl"></i>
+        <div class="location-card rv">
+          <svg class="location-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <use href="#i-church"/>
+          </svg>
+          <h2>Misa de agradecimiento</h2>
+          <p class="location-time">1:00 PM</p>
+          <p class="location-name">Parroquia de la Inmaculada Concepción</p>
+          <p class="location-address">Zona Centro, 34900 Súchil, Dgo.</p>
+          <iframe class="location-map" title="Mapa de la parroquia" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Parroquia+de+la+Inmaculada+Concepción,+Súchil,+Durango&output=embed"></iframe>
+          <a class="location-button" href="https://maps.app.goo.gl/ARauU3Fqv31EXn4r5" target="_blank" rel="noopener">Ver ubicación</a>
+        </div>
+
+        <svg class="orn rv" aria-hidden="true"><use href="#orn"/></svg>
+
+        <div class="location-card rv">
+          <svg class="location-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <use href="#i-goblet"/>
+          </svg>
+          <h2>Recepción</h2>
+          <p class="location-time">3:00 PM</p>
+          <p class="location-name">Salón Casa Grande</p>
+          <p class="location-address">Calle M. Abasolo, Zona Centro, 34900 Súchil, Dgo.</p>
+          <iframe class="location-map" title="Mapa de Salón Casa Grande" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3655.4906355951507!2d-103.924105!3d23.622594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjPCsDM3JzIxLjMiTiAxMDPCsDU1JzI2LjgiVw!5e0!3m2!1ses-419!2smx!4v1796067155103!5m2!1ses-419!2smx"></iframe>
+          <a class="location-button" href="https://maps.app.goo.gl/fc23aYaEEjeTYw8p9" target="_blank" rel="noopener">Ver ubicación</a>
+        </div>
+      </section>
+
+      <!-- ITINERARIO -->
+      <section class="sec dcb" style="padding-top:20px">
+        <i class="deco d-flor br"></i>
+        <h2 class="rv">Itinerario de actividades</h2>
+        <div class="tl">
+          <div class="it rv">
+            <div><b>1:00 PM</b>Misa</div>
+            <span class="dot"><svg class="ti" viewBox="0 0 48 48"><use href="#i-church"/></svg></span>
+          </div>
+          <div class="it rv">
+            <div><b>3:00 PM</b>Recepción</div>
+            <span class="dot"><svg class="ti" viewBox="0 0 48 48"><use href="#i-goblet"/></svg></span>
+          </div>
+          <div class="it rv">
+            <div><b>3:30 PM</b>Comida</div>
+            <span class="dot"><svg class="ti" viewBox="0 0 48 48"><use href="#i-meal"/></svg></span>
+          </div>
+          <div class="it rv">
+            <div><b>7:00 PM</b>Entrada y Vals</div>
+            <span class="dot"><svg class="ti" viewBox="0 0 48 48"><use href="#i-waltz"/></svg></span>
+          </div>
+          <div class="it rv">
+            <div><b>8:00 PM</b>Brindis</div>
+            <span class="dot"><svg class="ti" viewBox="0 0 48 48"><use href="#i-toast"/></svg></span>
+          </div>
+          <div class="it rv">
+            <div><b>8:30 PM</b>Baile</div>
+            <span class="dot"><svg class="ti" viewBox="0 0 48 48"><use href="#i-dance"/></svg></span>
+          </div>
+        </div>
+      </section>
+
+      <figure class="band rv">
+        <img alt="Dayanna de perfil con su vestido de mariposas" src="images/foto-perfil.jpg">
+      </figure>
+
+      <!-- VESTIMENTA / REGALOS -->
+      <section class="sec">
+        <h2 class="rv">Código de vestimenta</h2>
+        <p class="small rv">Etiqueta</p>
+        <div class="dress rv">
+          <svg viewBox="0 0 60 76" fill="currentColor">
+            <path d="M18 5l12 12L42 5l12 8 4 24-8 2v34H10V39l-8-2 4-24z"/>
+            <path d="M22 10l8 24 8-24M30 34v38" fill="none" stroke="#fbf8ff" stroke-width="2"/>
+          </svg>
+          <svg viewBox="0 0 60 76" fill="currentColor">
+            <path d="M23 3h14l1 16 5 9 15 46H1l15-46 5-9z"/>
+            <path d="M20 28h20" stroke="#fbf8ff" stroke-width="2"/>
+          </svg>
+        </div>
+        <p class="rv">Con mucho cariño, les pedimos evitar el color lila, ya que está reservado especialmente para la quinceañera.</p>
+        <svg class="orn"><use href="#orn"/></svg>
+      </section>
+
+      <section class="sec gift-sec">
+        <h2 class="rv">Mesa de regalos</h2>
+        <p class="gift-card rv">Su presencia es el regalo más hermoso.<br>Si deseas tener un detalle conmigo, te lo agradeceré con todo mi cariño.</p>
+      </section>
+
+      <section class="sec dc sm">
+        <i class="deco d-florr l"></i>
+        <i class="deco d-florr r"></i>
+        <h2 class="rv">Confirmar asistencia</h2>
+        <p class="rv">Por favor confirma tu asistencia</p>
+        <p class="rv confirmation-date">Fecha límite: 10 de diciembre de 2026</p>
+        <a class="btn rv" href="https://wa.me/526751270278?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20los%20XV%20de%20Dayanna.%20Mi%20nombre%20completo%20es%3A" target="_blank" rel="noopener">Confirmar aquí</a>
+        <p class="rv" style="margin-top:24px;font-size:.95rem">Puedes incluir tu nombre completo y el número de personas que asistirán.</p>
+        <p class="rv" style="margin-top:34px;font-size:1rem">Con mucho cariño, esta celebración es para que adolescentes y adultos puedan compartir y disfrutar juntos.</p>
+        <p class="rv" style="font-size:1rem">Tu presencia y alegría harán que esta noche sea inolvidable.</p>
+      </section>
+
+      <section class="end">
+        <i class="deco d-flor bl"></i>
+        <i class="deco d-flor br"></i>
+        <p class="script rv">¡Te esperamos!</p>
+        <div class="frame rv">
+          <img alt="Dayanna con su vestido blanco y corona" src="images/foto-vestido-blanco.jpg">
+        </div>
+        <p class="script rv" style="font-size:2.2rem;margin-top:28px;color:var(--deep)">Dayanna</p>
+        <p class="rv closing-date">23 de diciembre de 2026</p>
+      </section>
+    </main>
+
+    <audio id="aud" loop></audio>
+    <script src="js/script.js"></script>
+  </body>
+</html>
