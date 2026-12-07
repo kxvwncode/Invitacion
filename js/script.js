@@ -1,4 +1,4 @@
-const MUSIC_SRC = ""; // ← aquí va el archivo MP3 (por ejemplo "musica.mp3")
+const MUSIC_SRC = "Cancion.mp4"; // ← aquí va el archivo MP4 (por ejemplo "musica.mp4")
 const EVENT = new Date(2026, 11, 23, 13, 0);
 const $ = id => document.getElementById(id);
 
